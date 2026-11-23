@@ -64,6 +64,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./studio.css?v=20260914-nopalette" />
+    <link rel="stylesheet" href="./studio-chat.css" />
     <link rel="stylesheet" href="./vendor/swiper/swiper-bundle.min.css" />
     <script type="application/ld+json">
       {
@@ -913,6 +914,18 @@
                 </a>
               </div>
             </form>
+            <details class="studio-chat ym-hide-content" id="studio-chat" hidden>
+              <summary><span data-chat-label="open">Chat with us</span></summary>
+              <div class="studio-chat__body">
+                <div class="studio-chat__messages" role="log" aria-label="Messages" aria-relevant="additions" tabindex="0" hidden></div>
+                <p class="studio-chat__status" role="status"></p>
+                <form class="studio-chat__form">
+                  <label for="studio-chat-message" data-chat-label="message">Your message</label>
+                  <textarea id="studio-chat-message" class="ym-disable-keys" name="message" rows="2" maxlength="2000" placeholder="Write a message…" required></textarea>
+                  <button class="project-contact__submit" type="submit" data-chat-label="send">Send message</button>
+                </form>
+              </div>
+            </details>
           </div>
         </div>
       </section>
@@ -981,5 +994,6 @@
       </div>
     </dialog>
     <script src="./studio.js?v=20261113-first-party"></script>
+    <script src="./studio-chat.js" defer></script>
   </body>
 </html>
