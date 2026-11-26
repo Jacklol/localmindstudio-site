@@ -286,7 +286,7 @@
         ]
       }
     </script>
-      <script src="/site-services.js" defer></script>
+      <script src="/site-services.js?v=20261126" defer></script>
   </head>
   <body>
     <nav class="nav" aria-label="Studio navigation">
@@ -299,7 +299,7 @@
           <div class="nav-links">
             <a href="#cases">Cases</a>
             <a href="#competencies">Competencies</a>
-            <a href="#contact">Contact</a>
+            <a href="#contact" data-contact-intent="contacts">Contact</a>
           </div>
           <div class="nav-contacts" aria-label="Contacts">
             <a href="https://t.me/jackkorlive" target="_blank" rel="noreferrer" data-nav-telegram>@jackkorlive</a>
@@ -312,7 +312,7 @@
         </div>
       </div>
       <div class="nav-aside">
-        <a class="nav-call" href="#contact" data-open-contact aria-label="Request a call">
+        <a class="nav-call" href="#contact" data-open-contact data-contact-intent="callback" aria-label="Request a call">
           <span data-nav-call>Request a call</span>
           <span class="nav-call__icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -337,7 +337,7 @@
             Development, design, SEO and AI – from idea to launch and support.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#contact" data-open-contact>
+            <a class="button primary" href="#contact" data-open-contact data-contact-intent="callback">
               <span data-hero-action-primary>Request a call</span>
               <span class="hero-button-arrow" aria-hidden="true">→</span>
             </a>
@@ -994,6 +994,6 @@
       </div>
     </dialog>
     <script src="./studio.js?v=20261113-first-party"></script>
-    <script src="./studio-chat.js" defer></script>
+    <script src="./studio-chat.js?v=20261126" defer></script>
   </body>
 </html>

@@ -142,6 +142,7 @@
   new MutationObserver(translate).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   chat.addEventListener('toggle', () => {
     if (chat.open) {
+      window.SiteServices?.track('chat_open');
       messages.scrollTop = messages.scrollHeight;
       refreshOpenChat();
     }

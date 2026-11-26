@@ -56,6 +56,9 @@
   });
   document.addEventListener('click',event=>{
     const link=event.target instanceof Element?event.target.closest('a[href]'):null;if(!link)return;
+    const intent=link.dataset.contactIntent;
+    if(intent==='contacts')track('contacts_nav_click');
+    if(intent==='callback')track('callback_click');
     const raw=link.getAttribute('href')||'';
     if(raw.startsWith('mailto:'))track('email_click');
     else if(raw.startsWith('tel:'))track('phone_click');
