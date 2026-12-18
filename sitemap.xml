@@ -102,4 +102,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://localmindstudio.site/content-studio/</loc></url>
+  <url><loc>https://localmindstudio.site/content-studio/privacy/</loc></url>
+  <url><loc>https://localmindstudio.site/content-studio/terms/</loc></url>
 </urlset>
